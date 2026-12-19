@@ -20,10 +20,11 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-[1440px] items-start gap-12 lg:grid-cols-[0.9fr_1.1fr]">
           <div className="photo-frame relative aspect-[3/4]">
             <Image
-              src="/images/work/catcher-portrait-bw.jpg"
-              alt="Black and white close portrait of a catcher in gear"
+              src="/images/work/about-sideline-photographer.jpg"
+              alt="Photographer with a long lens standing in the stadium stands, wearing a freshman mum"
               fill
-              className="object-cover object-[center_12%]"
+              unoptimized
+              className="object-cover object-[center_28%]"
               sizes="(max-width: 1024px) 100vw, 45vw"
             />
           </div>
