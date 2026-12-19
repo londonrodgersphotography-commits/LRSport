@@ -65,11 +65,10 @@ export default function PricingPage() {
               coverage for 2 season games.
             </p>
             <ul className="mt-8 space-y-2 text-sm text-chalk/85">
-              <li>High-resolution portrait for your X profile and recruiting platforms</li>
+              <li>High-resolution portrait digital download for your X profile and recruiting platforms</li>
               <li>Game-day coverage for 2 season games</li>
-              <li>Digital downloads</li>
             </ul>
-            <p className="mt-6 text-sm text-chalk/85">
+            <p className="mt-6 text-sm italic text-chalk/85">
               Games outside of a 25 mile radius will incur additional travel costs.
             </p>
           </article>
