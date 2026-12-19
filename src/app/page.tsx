@@ -29,7 +29,7 @@ export default function HomePage() {
             has a story.
           </h1>
           <p className="mt-6 text-sm leading-relaxed text-chalk/85">
-            Natural-light sports photography capturing athletes at every age and level, from everyday
+            Natural-light sports photography capturing athletes at every age and level, from
             game days to the moments that define a season. Proudly serving North Texas.
           </p>
           <div className="mt-8 flex flex-col gap-3">
@@ -63,7 +63,7 @@ export default function HomePage() {
             has a story.
           </h1>
           <p className="mt-7 max-w-md text-sm leading-relaxed text-chalk/85 md:text-base">
-            Natural-light sports photography capturing athletes at every age and level, from everyday
+            Natural-light sports photography capturing athletes at every age and level, from
             game days to the moments that define a season. Proudly serving North Texas.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">

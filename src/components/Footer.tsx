@@ -15,7 +15,7 @@ export function Footer() {
             className="h-auto w-[200px] md:w-[240px]"
           />
           <p className="mt-8 max-w-sm text-sm leading-relaxed text-chalk/65">
-            Natural-light game day photography. Every season deserves to be remembered.
+            Natural-light game day photography. Every season deserves to be remembered. Based in North Texas.
           </p>
         </div>
 
