@@ -27,7 +27,7 @@ export default function PortfolioPage() {
         <div className="mx-auto grid max-w-[1440px] gap-4 lg:grid-cols-[1.4fr_0.8fr]">
           <figure className="flex h-full flex-col">
             <div className="photo-frame relative aspect-[4/5] min-h-[420px] flex-1 lg:aspect-auto">
-              <Image src={lead.src} alt={lead.alt} fill unoptimized className="object-cover object-[center_18%]" sizes="(max-width: 1024px) 100vw, 60vw" priority />
+              <Image src={lead.src} alt={lead.alt} fill unoptimized className="object-cover object-[center_32%] lg:object-[center_12%]" sizes="(max-width: 1024px) 100vw, 60vw" priority />
             </div>
             <figcaption className="mt-3 flex justify-between text-[11px] uppercase tracking-[0.2em] text-chalk/50">
               <span>{lead.caption}</span>

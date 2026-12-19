@@ -36,9 +36,9 @@ export const hero = {
 
 export const work = [
   {
-    src: "/images/work/showcase-pitcher.jpg",
-    alt: "Pitcher in a black baseball jersey mid-delivery, ball in hand",
-    caption: "The delivery",
+    src: "/images/work/fenton-lookback.jpg",
+    alt: "Baseball player in a black hoodie and cap looking back over his shoulder, glove raised",
+    caption: "Looking back",
     sport: "Baseball",
   },
   {
