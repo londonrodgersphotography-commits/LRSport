@@ -21,15 +21,15 @@ export const nav = [
 ];
 
 export const sports = [
-  "Baseball",
-  "Football",
-  "Volleyball",
-  "Cheer",
+  "Recruiting Media",
   "Showcases",
   "Youth Sports",
-  "Soccer",
+  "Baseball",
   "Softball",
-  "Recruiting Media",
+  "Football",
+  "Cheer",
+  "Soccer",
+  "Volleyball",
 ];
 
 export const hero = {
