@@ -125,7 +125,7 @@ export const services = [
       "Traditional team portrait",
       "2-3 small group photos if desired",
       "High-resolution digital downloads",
-      "Additional single player portraits: $15/player",
+      "Additional single player portraits: $15/player, including two digital downloads of your individual player",
     ],
   },
 ];

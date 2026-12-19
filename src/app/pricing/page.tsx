@@ -50,7 +50,8 @@ export default function PricingPage() {
               <li>High-resolution digital downloads</li>
             </ul>
             <p className="mt-6 text-sm text-chalk/85">
-              Additional single player portraits are $15/player
+              Additional single player portraits are $15/player and include two digital downloads of
+              your individual player
             </p>
           </article>
         </div>
