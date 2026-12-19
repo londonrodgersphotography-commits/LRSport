@@ -23,7 +23,7 @@ export default function AboutPage() {
               src="/images/work/catcher-portrait-bw.jpg"
               alt="Black and white close portrait of a catcher in gear"
               fill
-              className="object-cover"
+              className="object-cover object-[center_12%]"
               sizes="(max-width: 1024px) 100vw, 45vw"
             />
           </div>

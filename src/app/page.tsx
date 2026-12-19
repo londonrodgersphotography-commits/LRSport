@@ -19,7 +19,8 @@ export default function HomePage() {
           className="object-cover object-[center_35%]"
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-plum via-plum/35 to-plum/10" />
+        <div className="absolute inset-0 bg-gradient-to-b from-plum/70 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-plum via-plum/55 to-transparent" />
         <div className="relative z-10 mx-auto w-full max-w-[1440px] px-5 pb-14 pt-36 md:px-10 md:pb-20">
           <p className="tracked text-[10px] font-medium uppercase text-coral md:text-[11px]">{site.tagline}</p>
           <h1 className="mt-5 max-w-4xl text-5xl font-medium leading-[0.92] tracking-tight md:text-7xl lg:text-8xl">
@@ -27,19 +28,17 @@ export default function HomePage() {
             <br />
             has a story.
           </h1>
-          <div className="mt-8 flex max-w-3xl flex-col gap-8 md:flex-row md:items-end md:justify-between">
-            <p className="max-w-md text-sm leading-relaxed text-chalk/80 md:text-base">
-              Natural-light game day photography for baseball, football, volleyball, cheer, and the
-              weekends that decide a season.
-            </p>
-            <div className="flex flex-col gap-3 sm:flex-row">
-              <a href={`mailto:${site.email}`} className="btn btn-coral">
-                Check availability
-              </a>
-              <Link href="/portfolio" className="btn btn-ghost">
-                See the work
-              </Link>
-            </div>
+          <p className="mt-7 max-w-md text-sm leading-relaxed text-chalk/85 md:text-base">
+            Natural-light game day photography for baseball, football, volleyball, cheer, and the
+            weekends that decide a season.
+          </p>
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href={`mailto:${site.email}`} className="btn btn-coral">
+              Check availability
+            </a>
+            <Link href="/portfolio" className="btn btn-ghost">
+              See the work
+            </Link>
           </div>
         </div>
       </section>
@@ -56,23 +55,21 @@ export default function HomePage() {
       </section>
 
       <section className="px-5 py-24 md:px-10 md:py-32">
-        <div className="mx-auto grid max-w-[1440px] gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
+        <div className="mx-auto max-w-[1440px]">
           <p className="tracked text-[10px] font-medium uppercase text-coral">London Rodgers | Sport</p>
-          <div>
-            <h2 className="max-w-3xl text-3xl font-medium leading-[1.08] tracking-tight md:text-5xl">
-              Some seasons are measured in competition. Every season deserves to be remembered.
-            </h2>
-            <div className="mt-8 grid gap-6 text-[15px] leading-relaxed text-chalk/70 md:grid-cols-2 md:text-base">
-              <p>
-                I&apos;m London, a sports photographer with a soft spot for baseball. I chase the quiet
-                inning between the cheers, the dusty gloves, and the look on an athlete&apos;s face when
-                the camera disappears.
-              </p>
-              <p>
-                Whether it&apos;s first pitch or the final whistle, I want your photos to feel like a
-                breath of fresh air.
-              </p>
-            </div>
+          <h2 className="mt-5 max-w-4xl text-3xl font-medium leading-[1.08] tracking-tight md:text-5xl">
+            Some seasons are measured in competition. Every season deserves to be remembered.
+          </h2>
+          <div className="mt-8 grid max-w-4xl gap-6 text-[15px] leading-relaxed text-chalk/70 md:grid-cols-2 md:text-base">
+            <p>
+              I&apos;m London, a sports photographer with a soft spot for baseball. I chase the quiet
+              inning between the cheers, the dusty gloves, and the look on an athlete&apos;s face when
+              the camera disappears.
+            </p>
+            <p>
+              Whether it&apos;s first pitch or the final whistle, I want your photos to feel like a
+              breath of fresh air.
+            </p>
           </div>
         </div>
       </section>
@@ -90,8 +87,8 @@ export default function HomePage() {
           </div>
 
           <div className="mt-14 grid gap-4 lg:grid-cols-[1.35fr_0.65fr]">
-            <figure>
-              <div className="photo-frame relative aspect-[4/5] md:aspect-[5/4]">
+            <figure className="flex h-full flex-col">
+              <div className="photo-frame relative aspect-[4/5] min-h-[420px] flex-1 lg:aspect-auto">
                 <Image
                   src={feature.src}
                   alt={feature.alt}
@@ -174,7 +171,7 @@ export default function HomePage() {
               src="/images/work/catcher-portrait-bw.jpg"
               alt="Black and white close portrait of a catcher in gear"
               fill
-              className="object-cover"
+              className="object-cover object-[center_12%]"
               sizes="(max-width: 1024px) 100vw, 40vw"
             />
           </div>

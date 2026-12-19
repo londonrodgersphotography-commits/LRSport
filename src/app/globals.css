@@ -53,6 +53,7 @@ body {
   font-weight: 600;
   letter-spacing: 0.22em;
   text-transform: uppercase;
+  white-space: nowrap;
   transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease;
 }
 
