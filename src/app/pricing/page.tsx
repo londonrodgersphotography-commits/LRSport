@@ -15,7 +15,7 @@ export default function PricingPage() {
       <PageIntro
         kicker="Pricing"
         title="Simple packages for every season."
-        copy="Every booking is tailored to your team or game day. Reach out for current availability and a custom quote."
+        copy="Every booking is tailored to your team or game day. Reach out for current availability."
       />
 
       <section className="px-5 pb-24 md:px-10">
@@ -32,7 +32,7 @@ export default function PricingPage() {
               <li>Coverage of a full game</li>
               <li>Action, celebration, and sideline moments</li>
               <li>Online gallery of edited images</li>
-              <li>Personal-use download rights</li>
+              <li>Personal and Recruiting-use download rights</li>
             </ul>
           </article>
 
@@ -68,9 +68,6 @@ export default function PricingPage() {
               <li>High-resolution portrait digital download for your X profile and recruiting platforms</li>
               <li>Game-day coverage for 2 season games</li>
             </ul>
-            <p className="mt-6 text-sm italic text-chalk/85">
-              Games outside of a 25 mile radius will incur additional travel costs.
-            </p>
           </article>
         </div>
 

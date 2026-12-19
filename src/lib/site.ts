@@ -83,7 +83,7 @@ export const work = [
   {
     src: "/images/work/showcase-interview.jpg",
     alt: "Baseball player in a Twin Cities jersey being interviewed after the game",
-    caption: "After the game",
+    caption: "Behind the Scenes",
     sport: "Baseball",
   },
   {
@@ -116,7 +116,7 @@ export const services = [
       "Coverage of a full game",
       "Action, celebration, and sideline moments",
       "Online gallery of edited images",
-      "Personal-use download rights",
+      "Personal and Recruiting-use download rights",
     ],
   },
   {

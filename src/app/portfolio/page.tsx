@@ -15,7 +15,7 @@ export default function PortfolioPage() {
     <>
       <PageIntro
         kicker="Portfolio"
-        title="The season, frame by frame."
+        title="The season captured, frame by frame"
         action={
           <a href={site.sportsPortfolio} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
             View Full Portfolio
@@ -38,7 +38,7 @@ export default function PortfolioPage() {
             {[second, third].map((frame) => (
               <figure key={frame.src}>
                 <div className="photo-frame relative aspect-[4/5]">
-                  <Image src={frame.src} alt={frame.alt} fill unoptimized={frame.src.includes("showcase-") || frame.src.includes("eli-helmet") || frame.src.includes("football-huddle")} className={`object-cover ${frame.src.includes("football-huddle") ? "object-center" : "object-top"}`} sizes="(max-width: 1024px) 100vw, 35vw" />
+                  <Image src={frame.src} alt={frame.alt} fill unoptimized={frame.src.includes("showcase-") || frame.src.includes("eli-helmet") || frame.src.includes("football-huddle")} className={`object-cover ${frame.src.includes("football-huddle") ? "object-left" : "object-top"}`} sizes="(max-width: 1024px) 100vw, 35vw" />
                 </div>
                 <figcaption className="mt-3 flex justify-between text-[11px] uppercase tracking-[0.2em] text-chalk/50">
                   <span>{frame.caption}</span>
