@@ -13,7 +13,7 @@ export default function AboutPage() {
       <PageIntro
         kicker="About"
         title="A documentary eye. An editorial touch."
-        copy="I'm London, a sports photographer with a soft spot for baseball. I chase the quiet inning between the cheers and the dusty gloves."
+        copy="I'm London, a sports photographer drawn to the moments unfolding beyond the scoreboard. The anticipation before the play, the grit behind the performance, the emotion after the final whistle, and all the details that make an athlete's story worth telling."
       />
 
       <section className="px-5 pb-24 md:px-10">
