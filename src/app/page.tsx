@@ -92,18 +92,17 @@ export default function HomePage() {
         <div className="mx-auto max-w-[1440px]">
           <p className="tracked text-[10px] font-medium uppercase text-coral">London Rodgers | Sport</p>
           <h2 className="mt-5 max-w-4xl text-3xl font-medium leading-[1.08] tracking-tight md:text-5xl">
-            Some seasons are measured in competition. Every season deserves to be remembered.
+            High Performance. High Resolution.
           </h2>
-          <div className="mt-8 grid max-w-4xl gap-6 text-[15px] leading-relaxed text-chalk/70 md:grid-cols-2 md:text-base">
+          <div className="mt-8 max-w-3xl space-y-6 text-[15px] leading-relaxed text-chalk/70 md:text-base">
+            <p>The work speaks. The game proves it. The right image makes sure it&apos;s seen.</p>
             <p>
-              I&apos;m London, a sports photographer with a soft spot for baseball. I chase the quiet
-              inning between the cheers, the dusty gloves, and the look on an athlete&apos;s face when
-              the camera disappears.
+              I&apos;m London, a sports photographer focused on capturing athletes, their defining
+              moments, and the relentless work behind every play. From game-day intensity to the
+              details that set you apart, I create imagery that puts your talent in focus and your
+              story front and center.
             </p>
-            <p>
-              Whether it&apos;s first pitch or the final whistle, I want your photos to feel like a
-              breath of fresh air.
-            </p>
+            <p>Your next opportunity deserves to see you at your best.</p>
           </div>
         </div>
       </section>
