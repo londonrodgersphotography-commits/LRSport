@@ -128,7 +128,7 @@ export default function HomePage() {
                   alt={feature.alt}
                   fill
                   unoptimized
-                  className="object-cover object-center"
+                  className="object-cover object-[18%_center]"
                   sizes="(max-width: 1024px) 100vw, 60vw"
                 />
               </div>

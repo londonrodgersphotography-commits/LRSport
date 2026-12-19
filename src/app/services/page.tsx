@@ -13,10 +13,12 @@ const serviceImages = [
   {
     src: "/images/work/hero-home-play.jpg",
     alt: "Youth baseball play at home plate as the catcher reaches for the tag and the umpire calls it",
+    className: "object-cover",
   },
   {
-    src: "/images/work/dugout-portrait.jpg",
-    alt: "Athlete portrait in the dugout",
+    src: "/images/work/legacy-team-portrait.jpg",
+    alt: "Youth baseball team in green Legacy jerseys posing with two coaches on the field",
+    className: "object-cover object-top",
   },
 ];
 
@@ -38,8 +40,8 @@ export default function ServicesPage() {
                   src={serviceImages[index].src}
                   alt={serviceImages[index].alt}
                   fill
-                  unoptimized={serviceImages[index].src.includes("hero-home-play")}
-                  className="object-cover"
+                  unoptimized
+                  className={serviceImages[index].className}
                   sizes="(max-width: 1024px) 100vw, 50vw"
                 />
               </div>
