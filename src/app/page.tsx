@@ -3,9 +3,9 @@ import Link from "next/link";
 import { hero, services, site, sports, work } from "@/lib/site";
 
 export default function HomePage() {
-  const feature = work[4];
+  const feature = work[1];
   const pair = [work[2], work[5]];
-  const strip = [work[1], work[3], work[6]];
+  const strip = [work[4], work[3], work[6]];
 
   return (
     <>
@@ -128,7 +128,7 @@ export default function HomePage() {
                   alt={feature.alt}
                   fill
                   unoptimized
-                  className="object-cover object-[center_12%]"
+                  className="object-cover object-center"
                   sizes="(max-width: 1024px) 100vw, 60vw"
                 />
               </div>
@@ -167,7 +167,7 @@ export default function HomePage() {
                     src={frame.src}
                     alt={frame.alt}
                     fill
-                    unoptimized={frame.src.includes("showcase-") || frame.src.includes("eli-") || frame.src.includes("football-huddle") || frame.src.includes("eagles-")}
+                    unoptimized={frame.src.includes("showcase-") || frame.src.includes("eli-") || frame.src.includes("football-huddle") || frame.src.includes("eagles-") || frame.src.includes("catcher-portrait-bw")}
                     className="object-cover"
                     sizes="(max-width: 768px) 100vw, 33vw"
                   />
