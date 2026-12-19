@@ -40,30 +40,6 @@ export default function AboutPage() {
               unfold naturally. The result is imagery that captures more than how the moment looked.
               It preserves how it felt.
             </p>
-            <p>
-              London Rodgers | Sport is natural-light game day photography. Baseball is home base,
-              and the same eye covers football, volleyball, cheer, and showcase weekends.
-            </p>
-            <div className="grid gap-4 pt-4 sm:grid-cols-2">
-              <div className="photo-frame relative aspect-[4/5]">
-                <Image
-                  src="/images/work/dugout-portrait.jpg"
-                  alt="Baseball player seated in the dugout in uniform"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 640px) 100vw, 25vw"
-                />
-              </div>
-              <div className="photo-frame relative aspect-[4/5]">
-                <Image
-                  src="/images/work/athlete-portrait.jpg"
-                  alt="Baseball player in a Tigers jersey with arms crossed"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 640px) 100vw, 25vw"
-                />
-              </div>
-            </div>
           </div>
         </div>
       </section>
