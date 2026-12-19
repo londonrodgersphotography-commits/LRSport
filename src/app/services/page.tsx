@@ -11,8 +11,8 @@ export const metadata: Metadata = {
 
 const serviceImages = [
   {
-    src: "/images/work/jump-throw.jpg",
-    alt: "Infielder leaping to throw during a game",
+    src: "/images/work/hero-home-play.jpg",
+    alt: "Youth baseball play at home plate as the catcher reaches for the tag and the umpire calls it",
   },
   {
     src: "/images/work/dugout-portrait.jpg",
@@ -38,6 +38,7 @@ export default function ServicesPage() {
                   src={serviceImages[index].src}
                   alt={serviceImages[index].alt}
                   fill
+                  unoptimized={serviceImages[index].src.includes("hero-home-play")}
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 50vw"
                 />
