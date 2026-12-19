@@ -29,34 +29,103 @@ export const sports = [
   "Showcases",
 ];
 
+export const work = [
+  {
+    src: "/images/work/hero-catcher.jpg",
+    alt: "Catcher framing a pitch as the baseball arrives in the mitt",
+    caption: "The frame",
+    sport: "Baseball",
+  },
+  {
+    src: "/images/work/pitcher-follow.jpg",
+    alt: "Pitcher in follow-through after the release",
+    caption: "Release",
+    sport: "Baseball",
+  },
+  {
+    src: "/images/work/jump-throw.jpg",
+    alt: "Infielder leaping to throw, baseball in the air",
+    caption: "The turn",
+    sport: "Baseball",
+  },
+  {
+    src: "/images/work/fielding-machado.jpg",
+    alt: "Infielder fielding a ground ball, glove extended",
+    caption: "First step",
+    sport: "Baseball",
+  },
+  {
+    src: "/images/work/catcher-portrait-bw.jpg",
+    alt: "Black and white close portrait of a catcher in gear",
+    caption: "After the inning",
+    sport: "Portrait",
+  },
+  {
+    src: "/images/work/batter-stance.jpg",
+    alt: "Batter in a red helmet set in the box",
+    caption: "Set",
+    sport: "Baseball",
+  },
+  {
+    src: "/images/work/infield-glove.jpg",
+    alt: "Infielder fielding a ground ball on the dirt",
+    caption: "Dirt work",
+    sport: "Baseball",
+  },
+  {
+    src: "/images/work/catcher-receive.jpg",
+    alt: "Catcher receiving a pitch on the grass",
+    caption: "Receive",
+    sport: "Baseball",
+  },
+  {
+    src: "/images/work/catcher-set.jpg",
+    alt: "Catcher set behind the plate in full gear",
+    caption: "Behind the plate",
+    sport: "Baseball",
+  },
+  {
+    src: "/images/work/dugout-portrait.jpg",
+    alt: "Baseball player seated in the dugout in uniform",
+    caption: "Dugout",
+    sport: "Portrait",
+  },
+  {
+    src: "/images/work/athlete-portrait.jpg",
+    alt: "Baseball player in a Tigers jersey with arms crossed",
+    caption: "Portrait",
+    sport: "Portrait",
+  },
+];
+
 export const galleries = [
   {
     title: "Sports Portfolio",
     sport: "Baseball",
     href: "https://londonrodgersphotography.pixieset.com/baseballportfolio/",
-    image: "/images/slide-home.jpg",
-    alt: "Youth baseball player sliding into home as the catcher waits",
+    image: "/images/work/hero-catcher.jpg",
+    alt: "Catcher framing a pitch as the baseball arrives",
   },
   {
     title: "LCA Baseball Fall '26",
     sport: "Baseball",
     href: "https://londonrodgersphotography.pixieset.com/lcabaseballfall26/",
-    image: "/images/baseball-huddle.jpg",
-    alt: "Baseball teammates stacking hands in a pregame huddle",
+    image: "/images/work/fielding-machado.jpg",
+    alt: "Infielder fielding a ground ball",
   },
   {
     title: "LCA Varsity Fall Ball 9.29.26",
     sport: "Baseball",
     href: "https://londonrodgersphotography.pixieset.com/lcavarsityfallball92926/",
-    image: "/images/fall-ball.jpg",
-    alt: "Varsity baseball players watching from the dugout rail",
+    image: "/images/work/jump-throw.jpg",
+    alt: "Infielder leaping to throw",
   },
   {
     title: "Fenton Athletics College Showcase",
     sport: "Showcase",
     href: "https://londonrodgersphotography.pixieset.com/fentoncollegeshowcase11826/",
-    image: "/images/showcase.jpg",
-    alt: "College showcase baseball players gathered on the infield dirt",
+    image: "/images/work/pitcher-follow.jpg",
+    alt: "Pitcher in follow-through after the release",
   },
   {
     title: "LCA Football 8.28.26",

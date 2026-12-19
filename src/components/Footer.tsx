@@ -4,24 +4,24 @@ import { nav, site } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer className="border-t border-chalk/10 bg-plum-deep px-5 py-16 md:px-8">
-      <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-[1.2fr_1fr_1fr]">
+    <footer className="border-t border-chalk/10 bg-plum-deep px-5 py-20 md:px-10">
+      <div className="mx-auto grid max-w-[1440px] gap-14 md:grid-cols-[1.3fr_1fr_1fr]">
         <div>
           <Image
             src="/brand/camera-lockup.png"
             alt="London Rodgers Sport"
             width={420}
             height={262}
-            className="h-auto w-[220px] md:w-[260px]"
+            className="h-auto w-[200px] md:w-[240px]"
           />
-          <p className="mt-6 max-w-sm text-sm leading-relaxed text-chalk/70">
+          <p className="mt-8 max-w-sm text-sm leading-relaxed text-chalk/65">
             Natural-light game day photography. Every season deserves to be remembered.
           </p>
         </div>
 
         <div>
-          <p className="tracked text-[11px] font-semibold uppercase text-coral">Explore</p>
-          <ul className="mt-4 space-y-2 text-sm text-chalk/80">
+          <p className="tracked text-[10px] font-medium uppercase text-coral">Explore</p>
+          <ul className="mt-5 space-y-3 text-sm text-chalk/75">
             {nav.map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className="transition hover:text-coral">
@@ -38,8 +38,8 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="tracked text-[11px] font-semibold uppercase text-coral">Book</p>
-          <ul className="mt-4 space-y-2 text-sm text-chalk/80">
+          <p className="tracked text-[10px] font-medium uppercase text-coral">Book</p>
+          <ul className="mt-5 space-y-3 text-sm text-chalk/75">
             <li>
               <a href={`mailto:${site.email}`} className="transition hover:text-coral">
                 {site.email}
@@ -58,7 +58,7 @@ export function Footer() {
           </ul>
         </div>
       </div>
-      <p className="mx-auto mt-12 max-w-7xl text-[12px] text-chalk/45">
+      <p className="mx-auto mt-16 max-w-[1440px] text-[11px] tracking-[0.16em] text-chalk/40 uppercase">
         2026 © London Rodgers | Sport
       </p>
     </footer>
