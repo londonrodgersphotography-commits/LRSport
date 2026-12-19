@@ -22,8 +22,7 @@ export default function PricingPage() {
           <article className="bg-chalk p-8 text-plum md:p-12">
             <p className="text-[11px] font-medium tracking-[0.22em] text-coral">01</p>
             <h2 className="mt-4 text-3xl font-medium">Game Day Photography</h2>
-            <p className="mt-6 text-3xl font-medium">$50–$100</p>
-            <p className="mt-2 text-sm text-plum/55">Dependent on length of game</p>
+            <p className="mt-6 text-3xl font-medium">$50/hr</p>
             <p className="mt-6 text-[15px] leading-relaxed text-plum/70">
               Full-game storytelling from warm-ups through the final whistle, capturing the energy,
               emotion, and details that make the season unforgettable.
