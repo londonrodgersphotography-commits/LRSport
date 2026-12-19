@@ -33,67 +33,64 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="space-y-5">
-      <div className="grid gap-5 md:grid-cols-2">
+    <form onSubmit={onSubmit} className="space-y-6">
+      <div className="grid gap-6 md:grid-cols-2">
         <label className="block text-sm">
-          <span className="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-chalk/70">
+          <span className="mb-2 block text-[10px] font-medium uppercase tracking-[0.24em] text-chalk/60">
             Name
           </span>
           <input
             required
             name="name"
-            className="w-full border border-chalk/20 bg-transparent px-4 py-3 text-chalk outline-none transition focus:border-coral"
+            className="w-full border-0 border-b border-chalk/20 bg-transparent px-0 py-3 text-chalk outline-none transition focus:border-coral"
           />
         </label>
         <label className="block text-sm">
-          <span className="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-chalk/70">
+          <span className="mb-2 block text-[10px] font-medium uppercase tracking-[0.24em] text-chalk/60">
             Email
           </span>
           <input
             required
             type="email"
             name="email"
-            className="w-full border border-chalk/20 bg-transparent px-4 py-3 text-chalk outline-none transition focus:border-coral"
+            className="w-full border-0 border-b border-chalk/20 bg-transparent px-0 py-3 text-chalk outline-none transition focus:border-coral"
           />
         </label>
       </div>
-      <div className="grid gap-5 md:grid-cols-2">
+      <div className="grid gap-6 md:grid-cols-2">
         <label className="block text-sm">
-          <span className="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-chalk/70">
+          <span className="mb-2 block text-[10px] font-medium uppercase tracking-[0.24em] text-chalk/60">
             Sport or event
           </span>
           <input
             name="sport"
             placeholder="Baseball, football, team portraits..."
-            className="w-full border border-chalk/20 bg-transparent px-4 py-3 text-chalk outline-none transition placeholder:text-chalk/35 focus:border-coral"
+            className="w-full border-0 border-b border-chalk/20 bg-transparent px-0 py-3 text-chalk outline-none transition placeholder:text-chalk/30 focus:border-coral"
           />
         </label>
         <label className="block text-sm">
-          <span className="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-chalk/70">
+          <span className="mb-2 block text-[10px] font-medium uppercase tracking-[0.24em] text-chalk/60">
             Date
           </span>
           <input
             name="date"
             type="date"
-            className="w-full border border-chalk/20 bg-transparent px-4 py-3 text-chalk outline-none transition focus:border-coral"
+            className="w-full border-0 border-b border-chalk/20 bg-transparent px-0 py-3 text-chalk outline-none transition focus:border-coral"
           />
         </label>
       </div>
       <label className="block text-sm">
-        <span className="mb-2 block text-[11px] font-semibold uppercase tracking-[0.22em] text-chalk/70">
+        <span className="mb-2 block text-[10px] font-medium uppercase tracking-[0.24em] text-chalk/60">
           Tell me about the game or team
         </span>
         <textarea
           required
           name="message"
           rows={5}
-          className="w-full border border-chalk/20 bg-transparent px-4 py-3 text-chalk outline-none transition focus:border-coral"
+          className="w-full border-0 border-b border-chalk/20 bg-transparent px-0 py-3 text-chalk outline-none transition focus:border-coral"
         />
       </label>
-      <button
-        type="submit"
-        className="rounded-full bg-coral px-7 py-3 text-[12px] font-semibold uppercase tracking-[0.18em] text-plum transition hover:bg-chalk"
-      >
+      <button type="submit" className="btn btn-coral">
         Check availability
       </button>
       {sent ? (

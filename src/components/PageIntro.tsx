@@ -1,20 +1,27 @@
+import type { ReactNode } from "react";
+
 export function PageIntro({
   kicker,
   title,
   copy,
+  action,
 }: {
   kicker: string;
   title: string;
-  copy: string;
+  copy?: string;
+  action?: ReactNode;
 }) {
   return (
-    <section className="px-5 pb-12 pt-32 md:px-8 md:pt-40">
-      <div className="mx-auto max-w-7xl">
-        <p className="tracked text-[11px] font-semibold uppercase text-coral">{kicker}</p>
-        <h1 className="mt-4 max-w-4xl text-4xl font-extrabold leading-[1.05] tracking-tight md:text-6xl">
+    <section className="px-5 pb-14 pt-36 md:px-10 md:pt-44">
+      <div className="mx-auto max-w-[1440px]">
+        <p className="tracked text-[10px] font-medium uppercase text-coral">{kicker}</p>
+        <h1 className="mt-5 max-w-4xl text-4xl font-medium leading-[1.02] tracking-tight md:text-6xl lg:text-7xl">
           {title}
         </h1>
-        <p className="mt-6 max-w-2xl text-base leading-relaxed text-chalk/75 md:text-lg">{copy}</p>
+        {copy ? (
+          <p className="mt-7 max-w-2xl text-base leading-relaxed text-chalk/70 md:text-lg">{copy}</p>
+        ) : null}
+        {action ? <div className="mt-8">{action}</div> : null}
       </div>
     </section>
   );
