@@ -29,8 +29,8 @@ export default function HomePage() {
             has a story.
           </h1>
           <p className="mt-6 text-sm leading-relaxed text-chalk/85">
-            Natural-light game day photography for baseball, football, volleyball, cheer, and the
-            weekends that decide a season. Based in the North Texas area.
+            Natural-light sports photography capturing athletes at every age and level, from everyday
+            game days to the moments that define a season. Proudly serving North Texas.
           </p>
           <div className="mt-8 flex flex-col gap-3">
             <a href={`mailto:${site.email}`} className="btn btn-coral">
@@ -63,8 +63,8 @@ export default function HomePage() {
             has a story.
           </h1>
           <p className="mt-7 max-w-md text-sm leading-relaxed text-chalk/85 md:text-base">
-            Natural-light game day photography for baseball, football, volleyball, cheer, and the
-            weekends that decide a season. Based in the North Texas area.
+            Natural-light sports photography capturing athletes at every age and level, from everyday
+            game days to the moments that define a season. Proudly serving North Texas.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a href={`mailto:${site.email}`} className="btn btn-coral">
@@ -112,7 +112,7 @@ export default function HomePage() {
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>
               <p className="tracked text-[10px] font-medium uppercase text-coral">Selected work</p>
-              <h2 className="mt-4 text-3xl font-medium tracking-tight md:text-5xl">Game day, kept.</h2>
+              <h2 className="mt-4 text-3xl font-medium tracking-tight md:text-5xl">Full Effort. Full Focus.</h2>
             </div>
             <Link href="/portfolio" className="text-[11px] font-medium uppercase tracking-[0.22em] text-plum/60 hover:text-coral">
               View the portfolio
