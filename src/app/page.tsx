@@ -1,22 +1,54 @@
 import Image from "next/image";
 import Link from "next/link";
-import { services, site, sports, work } from "@/lib/site";
+import { hero, services, site, sports, work } from "@/lib/site";
 
 export default function HomePage() {
-  const lead = work[0];
   const feature = work[1];
   const pair = work.slice(2, 4);
   const strip = work.slice(4, 7);
 
   return (
     <>
-      <section className="relative flex min-h-[100svh] items-end overflow-hidden">
+      <section className="pt-16 md:hidden">
+        <div className="relative aspect-[1024/612] w-full">
+          <Image
+            src={hero.src}
+            alt={hero.alt}
+            fill
+            priority
+            className="object-cover"
+            sizes="100vw"
+          />
+        </div>
+        <div className="px-5 pb-14 pt-8">
+          <p className="tracked text-[10px] font-medium uppercase text-coral">{site.tagline}</p>
+          <h1 className="mt-4 text-5xl font-medium leading-[0.92] tracking-tight">
+            Every season
+            <br />
+            has a story.
+          </h1>
+          <p className="mt-6 text-sm leading-relaxed text-chalk/85">
+            Natural-light game day photography for baseball, football, volleyball, cheer, and the
+            weekends that decide a season.
+          </p>
+          <div className="mt-8 flex flex-col gap-3">
+            <a href={`mailto:${site.email}`} className="btn btn-coral">
+              Check availability
+            </a>
+            <Link href="/portfolio" className="btn btn-ghost">
+              See the work
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="relative hidden min-h-[100svh] items-end overflow-hidden md:flex">
         <Image
-          src={lead.src}
-          alt={lead.alt}
+          src={hero.src}
+          alt={hero.alt}
           fill
           priority
-          className="object-cover object-[center_35%]"
+          className="object-cover object-[center_62%]"
           sizes="100vw"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-plum/70 via-transparent to-transparent" />

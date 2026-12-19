@@ -29,6 +29,11 @@ export const sports = [
   "Showcases",
 ];
 
+export const hero = {
+  src: "/images/work/hero-home-play.jpg",
+  alt: "Youth baseball play at home plate as the catcher reaches for the tag and the umpire calls it",
+};
+
 export const work = [
   {
     src: "/images/work/hero-catcher.jpg",
