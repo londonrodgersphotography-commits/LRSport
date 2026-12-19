@@ -10,12 +10,13 @@ export default function HomePage() {
   return (
     <>
       <section className="pt-16 md:hidden">
-        <div className="relative aspect-[1024/612] w-full">
+        <div className="relative aspect-[1600/958] w-full">
           <Image
             src={hero.src}
             alt={hero.alt}
             fill
             priority
+            unoptimized
             className="object-cover"
             sizes="100vw"
           />
@@ -48,6 +49,7 @@ export default function HomePage() {
           alt={hero.alt}
           fill
           priority
+          unoptimized
           className="object-cover object-[center_62%]"
           sizes="100vw"
         />
