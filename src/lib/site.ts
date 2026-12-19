@@ -5,8 +5,8 @@ export const site = {
   description:
     "Natural-light game day photography. London Rodgers | Sport covers baseball, football, volleyball, cheer, and showcase weekends with a documentary eye and an editorial touch.",
   email: "londonrodgersphotography@gmail.com",
-  instagram: "https://www.instagram.com/lens.oflondon/",
-  instagramHandle: "@lens.oflondon",
+  instagram: "https://www.instagram.com/lrsportphotos/",
+  instagramHandle: "@lrsportphotos",
   venmo: "https://venmo.com/u/LondonRodgersPhotography",
   pixieset: "https://londonrodgersphotography.pixieset.com/",
   sportsPortfolio: "https://londonrodgersphotography.pixieset.com/baseballportfolio/",
@@ -23,10 +23,10 @@ export const nav = [
 export const sports = [
   "Baseball",
   "Football",
-  "Flag Football",
   "Volleyball",
   "Cheer",
   "Showcases",
+  "Youth Sports",
 ];
 
 export const hero = {
@@ -42,10 +42,10 @@ export const work = [
     sport: "Baseball",
   },
   {
-    src: "/images/work/showcase-catcher.jpg",
-    alt: "Catcher dropping to a knee to frame a pitch as the baseball arrives",
-    caption: "The frame",
-    sport: "Baseball",
+    src: "/images/work/football-huddle.jpg",
+    alt: "Youth football players in green jerseys and white helmets gathered in a huddle",
+    caption: "The huddle",
+    sport: "Football",
   },
   {
     src: "/images/work/eli-helmet.jpg",
@@ -120,7 +120,7 @@ export const services = [
     number: "02",
     title: "Team Portraits",
     summary:
-      "Team portraits and individual athletic headshots that look as sharp in a yearbook as they do on the fridge.",
+      "Team portraits and individual athletic headshots that look sharp on the fridge and long after the season.",
     details: [
       "Team group portrait",
       "Individual athlete portraits",

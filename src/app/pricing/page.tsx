@@ -42,8 +42,8 @@ export default function PricingPage() {
             <p className="mt-6 text-3xl font-medium">$50</p>
             <p className="mt-2 text-sm text-chalk/55">Up to 20 athletes</p>
             <p className="mt-6 text-[15px] leading-relaxed text-chalk/70">
-              Clean, cohesive team and individual portraits that look as sharp in a yearbook as they
-              do on the fridge.
+              Clean, cohesive team and individual portraits that look sharp on the fridge and long
+              after the season.
             </p>
             <ul className="mt-8 space-y-2 text-sm text-chalk/85">
               <li>Team group portrait</li>

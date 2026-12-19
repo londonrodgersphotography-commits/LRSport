@@ -128,7 +128,7 @@ export default function HomePage() {
                   alt={feature.alt}
                   fill
                   unoptimized
-                  className="object-cover object-[center_30%]"
+                  className="object-cover object-center"
                   sizes="(max-width: 1024px) 100vw, 60vw"
                 />
               </div>
@@ -205,10 +205,11 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-[1440px] items-center gap-12 lg:grid-cols-[0.85fr_1.15fr]">
           <div className="photo-frame relative aspect-[3/4]">
             <Image
-              src="/images/work/catcher-portrait-bw.jpg"
-              alt="Black and white close portrait of a catcher in gear"
+              src="/images/work/approach-catcher.jpg"
+              alt="Catcher in a gray helmet and navy jersey crouched behind the plate, glove raised"
               fill
-              className="object-cover object-[center_12%]"
+              unoptimized
+              className="object-cover object-center"
               sizes="(max-width: 1024px) 100vw, 40vw"
             />
           </div>

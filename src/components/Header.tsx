@@ -6,6 +6,16 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { nav, site } from "@/lib/site";
 
+function InstagramIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className="h-5 w-5 fill-none stroke-current" strokeWidth="1.6">
+      <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.2" cy="6.8" r="0.8" className="fill-current stroke-none" />
+    </svg>
+  );
+}
+
 export function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
@@ -68,10 +78,29 @@ export function Header() {
                 </Link>
               );
             })}
+            <a
+              href={site.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              className="text-chalk/75 transition hover:text-chalk"
+            >
+              <InstagramIcon />
+            </a>
             <a href={`mailto:${site.email}`} className="btn btn-coral min-h-10 px-4">
               Check availability
             </a>
           </nav>
+
+          <a
+            href={site.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            className="relative z-50 ml-auto mr-3 flex h-10 w-10 items-center justify-center text-chalk/80 transition hover:text-chalk lg:hidden"
+          >
+            <InstagramIcon />
+          </a>
 
           <button
             type="button"
