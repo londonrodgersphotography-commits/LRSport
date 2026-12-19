@@ -28,7 +28,7 @@ export default function ServicesPage() {
       <PageIntro
         kicker="Services"
         title="Coverage built around the game."
-        copy="Two ways to keep the season: full-game storytelling, and portraits that still look like the athlete after the lights go down."
+        copy="Two ways to capture the season: full-game storytelling, and portraits that still look like the athlete after the lights go down."
       />
 
       <section className="px-5 pb-24 md:px-10">
