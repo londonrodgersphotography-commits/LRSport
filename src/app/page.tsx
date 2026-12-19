@@ -30,7 +30,7 @@ export default function HomePage() {
           </h1>
           <p className="mt-6 text-sm leading-relaxed text-chalk/85">
             Natural-light game day photography for baseball, football, volleyball, cheer, and the
-            weekends that decide a season.
+            weekends that decide a season. Based in the North Texas area.
           </p>
           <div className="mt-8 flex flex-col gap-3">
             <a href={`mailto:${site.email}`} className="btn btn-coral">
@@ -64,7 +64,7 @@ export default function HomePage() {
           </h1>
           <p className="mt-7 max-w-md text-sm leading-relaxed text-chalk/85 md:text-base">
             Natural-light game day photography for baseball, football, volleyball, cheer, and the
-            weekends that decide a season.
+            weekends that decide a season. Based in the North Texas area.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a href={`mailto:${site.email}`} className="btn btn-coral">

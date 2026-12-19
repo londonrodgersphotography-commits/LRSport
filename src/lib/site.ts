@@ -27,6 +27,9 @@ export const sports = [
   "Cheer",
   "Showcases",
   "Youth Sports",
+  "Soccer",
+  "Softball",
+  "Recruiting Media",
 ];
 
 export const hero = {
