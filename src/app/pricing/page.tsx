@@ -38,17 +38,20 @@ export default function PricingPage() {
           <article className="border border-chalk/15 p-8 md:p-12">
             <p className="text-[11px] font-medium tracking-[0.22em] text-coral">02</p>
             <h2 className="mt-4 text-3xl font-medium">Team Portraits</h2>
-            <p className="mt-6 text-3xl font-medium">$50/hr</p>
-            <p className="mt-2 text-sm text-chalk/55">Up to 20 athletes</p>
+            <p className="mt-6 text-3xl font-medium">$50</p>
+            <p className="mt-2 text-sm text-chalk/55">Team photo</p>
             <p className="mt-6 text-[15px] leading-relaxed text-chalk/70">
-              Clean, cohesive team and individual portraits that look sharp on the fridge and long
-              after the season.
+              A 15-20 minute session before or after a game. Includes a traditional team portrait,
+              2-3 small group photos if desired, and high-resolution digital downloads.
             </p>
             <ul className="mt-8 space-y-2 text-sm text-chalk/85">
-              <li>Team group portrait</li>
-              <li>Individual athlete portraits</li>
-              <li>Online gallery of edited images</li>
+              <li>Traditional team portrait</li>
+              <li>2-3 small group photos if desired</li>
+              <li>High-resolution digital downloads</li>
             </ul>
+            <p className="mt-6 text-sm text-chalk/85">
+              Additional single player portraits are $15/player
+            </p>
           </article>
         </div>
 

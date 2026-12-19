@@ -120,11 +120,12 @@ export const services = [
     number: "02",
     title: "Team Portraits",
     summary:
-      "Team portraits and individual athletic headshots that look sharp on the fridge and long after the season.",
+      "A 15-20 minute team photo session before or after a game, with a traditional team portrait and high-resolution digital downloads.",
     details: [
-      "Team group portrait",
-      "Individual athlete portraits",
-      "Online gallery of edited images",
+      "Traditional team portrait",
+      "2-3 small group photos if desired",
+      "High-resolution digital downloads",
+      "Additional single player portraits: $15/player",
     ],
   },
 ];
