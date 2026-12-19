@@ -16,7 +16,11 @@ export default function PortfolioPage() {
       <PageIntro
         kicker="Portfolio"
         title="The season, frame by frame."
-        copy="Selected game-day frames with a clean, editorial eye. Open a gallery for the full set from baseball, football, volleyball, cheer, and showcase weekends."
+        action={
+          <a href={site.sportsPortfolio} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+            View Full Portfolio
+          </a>
+        }
       />
 
       <section className="px-5 pb-8 md:px-10">
@@ -76,12 +80,12 @@ export default function PortfolioPage() {
           </a>
           <div>
             <p className="tracked text-[10px] font-medium uppercase text-coral">Galleries</p>
-            <h2 className="mt-4 text-3xl font-medium tracking-tight md:text-5xl">Sports portfolio</h2>
+            <h2 className="mt-4 text-3xl font-medium uppercase tracking-tight md:text-5xl">Sports portfolio</h2>
             <p className="mt-6 max-w-md text-[15px] leading-relaxed text-plum/70">
-              The full baseball album, from the first pitch through the last out.
+              Game-day photographs from baseball, football, volleyball, cheer, and showcase weekends.
             </p>
             <a href={site.sportsPortfolio} target="_blank" rel="noopener noreferrer" className="btn btn-ink mt-10">
-              Open the album
+              View Portfolio
             </a>
           </div>
         </div>
