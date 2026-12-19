@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { PageIntro } from "@/components/PageIntro";
-import { galleries, site, work } from "@/lib/site";
+import { site, work } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Portfolio",
-  description: "Sports photography galleries from London Rodgers | Sport.",
+  description: "Sports photography from London Rodgers | Sport, including the baseball portfolio album.",
 };
 
 export default function PortfolioPage() {
@@ -23,7 +23,7 @@ export default function PortfolioPage() {
         <div className="mx-auto grid max-w-[1440px] gap-4 lg:grid-cols-[1.4fr_0.8fr]">
           <figure className="flex h-full flex-col">
             <div className="photo-frame relative aspect-[4/5] min-h-[420px] flex-1 lg:aspect-auto">
-              <Image src={lead.src} alt={lead.alt} fill className="object-cover object-[center_30%]" sizes="(max-width: 1024px) 100vw, 60vw" priority />
+              <Image src={lead.src} alt={lead.alt} fill unoptimized className="object-cover object-[center_18%]" sizes="(max-width: 1024px) 100vw, 60vw" priority />
             </div>
             <figcaption className="mt-3 flex justify-between text-[11px] uppercase tracking-[0.2em] text-chalk/50">
               <span>{lead.caption}</span>
@@ -34,7 +34,7 @@ export default function PortfolioPage() {
             {[second, third].map((frame) => (
               <figure key={frame.src}>
                 <div className="photo-frame relative aspect-[4/5]">
-                  <Image src={frame.src} alt={frame.alt} fill className="object-cover object-top" sizes="(max-width: 1024px) 100vw, 35vw" />
+                  <Image src={frame.src} alt={frame.alt} fill unoptimized={frame.src.includes("showcase-") || frame.src.includes("eli-helmet")} className="object-cover object-top" sizes="(max-width: 1024px) 100vw, 35vw" />
                 </div>
                 <figcaption className="mt-3 flex justify-between text-[11px] uppercase tracking-[0.2em] text-chalk/50">
                   <span>{frame.caption}</span>
@@ -51,7 +51,7 @@ export default function PortfolioPage() {
           {rest.map((frame) => (
             <figure key={frame.src}>
               <div className="photo-frame relative aspect-[4/5]">
-                <Image src={frame.src} alt={frame.alt} fill className="object-cover" sizes="(max-width: 768px) 100vw, 33vw" />
+                <Image src={frame.src} alt={frame.alt} fill unoptimized={frame.src.includes("eagles-") || frame.src.includes("showcase-") || frame.src.includes("eli-")} className={`object-cover ${frame.src.includes("eagles-") ? "object-[center_30%]" : ""} ${frame.src.includes("interview") ? "object-[72%_center]" : ""}`} sizes="(max-width: 768px) 100vw, 33vw" />
               </div>
               <figcaption className="mt-3 flex justify-between text-[11px] uppercase tracking-[0.2em] text-chalk/50">
                 <span>{frame.caption}</span>
@@ -63,30 +63,27 @@ export default function PortfolioPage() {
       </section>
 
       <section className="mt-16 bg-chalk px-5 py-24 text-plum md:px-10">
-        <div className="mx-auto max-w-[1440px]">
-          <p className="tracked text-[10px] font-medium uppercase text-coral">Galleries</p>
-          <h2 className="mt-4 text-3xl font-medium tracking-tight md:text-5xl">Recent sports work</h2>
-          <div className="mt-14 grid gap-10 md:grid-cols-2 lg:grid-cols-3">
-            {galleries.map((gallery) => (
-              <a key={gallery.href} href={gallery.href} target="_blank" rel="noopener noreferrer" className="group block">
-                <div className="photo-frame relative aspect-[4/3]">
-                  <Image
-                    src={gallery.image}
-                    alt={gallery.alt}
-                    fill
-                    className="object-cover"
-                    sizes="(max-width: 768px) 100vw, 33vw"
-                  />
-                </div>
-                <p className="mt-4 text-[10px] font-medium uppercase tracking-[0.22em] text-coral">{gallery.sport}</p>
-                <h3 className="mt-2 text-xl font-medium">{gallery.title}</h3>
-                <span className="mt-2 inline-block text-sm text-plum/55 group-hover:text-coral">Open gallery</span>
-              </a>
-            ))}
-          </div>
-          <a href={site.sportsPortfolio} target="_blank" rel="noopener noreferrer" className="btn btn-ink mt-14">
-            Full sports portfolio
+        <div className="mx-auto grid max-w-[1440px] items-center gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
+          <a href={site.sportsPortfolio} target="_blank" rel="noopener noreferrer" className="photo-frame relative block aspect-[4/5] lg:aspect-[4/5]">
+            <Image
+              src="/images/work/portfolio-catcher.jpg"
+              alt="Catcher in a black helmet and chest protector looking toward the field"
+              fill
+              unoptimized
+              className="object-cover object-center"
+              sizes="(max-width: 1024px) 100vw, 55vw"
+            />
           </a>
+          <div>
+            <p className="tracked text-[10px] font-medium uppercase text-coral">Galleries</p>
+            <h2 className="mt-4 text-3xl font-medium tracking-tight md:text-5xl">Sports portfolio</h2>
+            <p className="mt-6 max-w-md text-[15px] leading-relaxed text-plum/70">
+              The full baseball album, from the first pitch through the last out.
+            </p>
+            <a href={site.sportsPortfolio} target="_blank" rel="noopener noreferrer" className="btn btn-ink mt-10">
+              Open the album
+            </a>
+          </div>
         </div>
       </section>
     </>

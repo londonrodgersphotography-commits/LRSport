@@ -36,27 +36,27 @@ export const hero = {
 
 export const work = [
   {
-    src: "/images/work/hero-catcher.jpg",
-    alt: "Catcher framing a pitch as the baseball arrives in the mitt",
+    src: "/images/work/showcase-pitcher.jpg",
+    alt: "Pitcher in a black baseball jersey mid-delivery, ball in hand",
+    caption: "The delivery",
+    sport: "Baseball",
+  },
+  {
+    src: "/images/work/showcase-catcher.jpg",
+    alt: "Catcher dropping to a knee to frame a pitch as the baseball arrives",
     caption: "The frame",
     sport: "Baseball",
   },
   {
-    src: "/images/work/pitcher-follow.jpg",
-    alt: "Pitcher in follow-through after the release",
-    caption: "Release",
-    sport: "Baseball",
+    src: "/images/work/eli-helmet.jpg",
+    alt: "Black and white close-up of a football player in a Riddell helmet",
+    caption: "Under the helmet",
+    sport: "Football",
   },
   {
-    src: "/images/work/jump-throw.jpg",
-    alt: "Infielder leaping to throw, baseball in the air",
-    caption: "The turn",
-    sport: "Baseball",
-  },
-  {
-    src: "/images/work/fielding-machado.jpg",
-    alt: "Infielder fielding a ground ball, glove extended",
-    caption: "First step",
+    src: "/images/work/eagles-catcher.jpg",
+    alt: "Young catcher kneeling in the dirt in full gear, glove resting beside him",
+    caption: "In the dirt",
     sport: "Baseball",
   },
   {
@@ -66,21 +66,21 @@ export const work = [
     sport: "Portrait",
   },
   {
-    src: "/images/work/batter-stance.jpg",
-    alt: "Batter in a red helmet set in the box",
+    src: "/images/work/showcase-batter.jpg",
+    alt: "Batter in a red helmet and orange sunglasses set in the box",
     caption: "Set",
     sport: "Baseball",
   },
   {
-    src: "/images/work/infield-glove.jpg",
-    alt: "Infielder fielding a ground ball on the dirt",
-    caption: "Dirt work",
-    sport: "Baseball",
+    src: "/images/work/eli-run.jpg",
+    alt: "Football player in a green jersey carrying the ball down the field",
+    caption: "Open field",
+    sport: "Football",
   },
   {
-    src: "/images/work/catcher-receive.jpg",
-    alt: "Catcher receiving a pitch on the grass",
-    caption: "Receive",
+    src: "/images/work/showcase-interview.jpg",
+    alt: "Baseball player in a Twin Cities jersey being interviewed after the game",
+    caption: "After the game",
     sport: "Baseball",
   },
   {
@@ -100,72 +100,6 @@ export const work = [
     alt: "Baseball player in a Tigers jersey with arms crossed",
     caption: "Portrait",
     sport: "Portrait",
-  },
-];
-
-export const galleries = [
-  {
-    title: "Sports Portfolio",
-    sport: "Baseball",
-    href: "https://londonrodgersphotography.pixieset.com/baseballportfolio/",
-    image: "/images/work/hero-catcher.jpg",
-    alt: "Catcher framing a pitch as the baseball arrives",
-  },
-  {
-    title: "LCA Baseball Fall '26",
-    sport: "Baseball",
-    href: "https://londonrodgersphotography.pixieset.com/lcabaseballfall26/",
-    image: "/images/work/fielding-machado.jpg",
-    alt: "Infielder fielding a ground ball",
-  },
-  {
-    title: "LCA Varsity Fall Ball 9.29.26",
-    sport: "Baseball",
-    href: "https://londonrodgersphotography.pixieset.com/lcavarsityfallball92926/",
-    image: "/images/work/jump-throw.jpg",
-    alt: "Infielder leaping to throw",
-  },
-  {
-    title: "Fenton Athletics College Showcase",
-    sport: "Showcase",
-    href: "https://londonrodgersphotography.pixieset.com/fentoncollegeshowcase11826/",
-    image: "/images/work/pitcher-follow.jpg",
-    alt: "Pitcher in follow-through after the release",
-  },
-  {
-    title: "LCA Football 8.28.26",
-    sport: "Football",
-    href: "https://londonrodgersphotography.pixieset.com/lcafootball82826/",
-    image: "/images/football-portrait.jpg",
-    alt: "Football player in a green jersey and black helmet at golden hour",
-  },
-  {
-    title: "Eli Stack Football Game 9.24.26",
-    sport: "Football",
-    href: "https://londonrodgersphotography.pixieset.com/elistackfootballgame92426/",
-    image: "/images/helmet-detail.jpg",
-    alt: "Close detail of a white Riddell football helmet",
-  },
-  {
-    title: "Celina Bobcats Flag Football",
-    sport: "Flag Football",
-    href: "https://londonrodgersphotography.pixieset.com/celinabobcatsflagfootball103126/",
-    image: "/images/flag-football.jpg",
-    alt: "Two flag football players competing for the ball on the grass",
-  },
-  {
-    title: "LCA JV Volleyball 10.7.26",
-    sport: "Volleyball",
-    href: "https://londonrodgersphotography.pixieset.com/lcajvvolleyball10726/",
-    image: "/images/volleyball.jpg",
-    alt: "Volleyball player watching the play with her arm raised",
-  },
-  {
-    title: "LCA 8th Grade Cheer 10.8.26",
-    sport: "Cheer",
-    href: "https://londonrodgersphotography.pixieset.com/lca8thgradecheer10826/",
-    image: "/images/cheer.jpg",
-    alt: "Cheerleaders on the track holding green and gold pom-poms",
   },
 ];
 

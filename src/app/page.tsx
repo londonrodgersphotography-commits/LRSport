@@ -127,7 +127,8 @@ export default function HomePage() {
                   src={feature.src}
                   alt={feature.alt}
                   fill
-                  className="object-cover object-top"
+                  unoptimized
+                  className="object-cover object-[center_30%]"
                   sizes="(max-width: 1024px) 100vw, 60vw"
                 />
               </div>
@@ -144,6 +145,7 @@ export default function HomePage() {
                       src={frame.src}
                       alt={frame.alt}
                       fill
+                      unoptimized={frame.src.includes("showcase-") || frame.src.includes("eli-helmet") || frame.src.includes("eagles-")}
                       className="object-cover"
                       sizes="(max-width: 1024px) 100vw, 30vw"
                     />
@@ -165,6 +167,7 @@ export default function HomePage() {
                     src={frame.src}
                     alt={frame.alt}
                     fill
+                    unoptimized={frame.src.includes("showcase-") || frame.src.includes("eli-")}
                     className="object-cover"
                     sizes="(max-width: 768px) 100vw, 33vw"
                   />
